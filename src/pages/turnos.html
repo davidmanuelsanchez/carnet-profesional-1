@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Turnos - Carnet Digital Profesional</title>
+  <link rel="stylesheet" href="../styles.css/turnos.css">
+</head>
+<body>
+
+  <header>
+    <h1>Carnet Digital Profesional</h1>
+    <nav>
+      <a href="../../index.html">Inicio</a>
+      <a href="turnos.html" class="activo">Turnos</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Reserva de Turnos</h2>
+      <p>Completa el formulario para agendar tu atención presencial o validación biométrica.</p>
+    </section>
+
+    <form action="#" method="post">
+      <div class="campo">
+        <label for="nombre">Nombre y Apellido:</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Ej. Ana Gómez" required>
+      </div>
+
+      <div class="campo">
+        <label for="dni">Número de Documento (DNI):</label>
+        <input type="text" id="dni" name="dni" placeholder="Ej. 35123456" required>
+      </div>
+
+      <div class="campo">
+        <label for="tramite">Tipo de Trámite:</label>
+        <select id="tramite" name="tramite">
+          <option value="primera-vez">Primera Vez</option>
+          <option value="renovacion">Renovación</option>
+          <option value="duplicado">Duplicado por extravío</option>
+        </select>
+      </div>
+
+      <div class="campo">
+        <label for="fecha">Fecha preferida:</label>
+        <input type="date" id="fecha" name="fecha" required>
+      </div>
+
+      <button type="submit">Confirmar Turno</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>Portal Carnet Digital Profesional - DAVID SANCHEZ 2026</p>
+  </footer>
+
+</body>
+</html>

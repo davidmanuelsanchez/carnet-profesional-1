@@ -1,0 +1,183 @@
+/* Box Model base */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #222222;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Encabezado y navegación */
+header {
+  background-color: #0b4f6c;
+  color: #ffffff;
+  padding: 20px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+nav {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 14px;
+  border: 1px solid #ffffff;
+  border-radius: 4px;
+}
+
+nav a:hover,
+nav a.activo {
+  background-color: #ffffff;
+  color: #0b4f6c;
+}
+
+/* Contenido principal */
+main {
+  flex: 1;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Sección de bienvenida con foto encuadrada */
+.intro {
+  background-color: #ffffff;
+  padding: 25px;
+  border-left: 5px solid #0b4f6c;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.intro-texto {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.intro-texto h2 {
+  color: #0b4f6c;
+}
+
+.acciones-intro {
+  display: flex;
+  margin-top: 4px;
+}
+
+.boton-enlace {
+  background-color: #0b4f6c;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.boton-enlace:hover {
+  background-color: #08394f;
+}
+
+.intro-imagen {
+  flex: 0 0 420px;
+  background-color: #f4f6f9;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.intro-imagen img {
+  display: block;
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.pie-foto {
+  font-size: 13px;
+  color: #4b5563;
+  text-align: center;
+}
+
+/* Tarjetas de inicio */
+.contenedor-flex {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.tarjeta {
+  background-color: #ffffff;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  padding: 20px;
+  flex: 1;
+  min-width: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tarjeta h3 {
+  color: #0b4f6c;
+  border-bottom: 1px solid #e1e4e8;
+  padding-bottom: 8px;
+}
+
+/* Pie de página */
+footer {
+  background-color: #1c2833;
+  color: #ffffff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Pantallas pequeñas: foto arriba del texto */
+@media (max-width: 768px) {
+  header {
+    padding: 18px 20px;
+  }
+
+  main {
+    padding: 20px;
+  }
+
+  .intro {
+    flex-direction: column-reverse;
+    align-items: stretch;
+    padding: 20px;
+  }
+
+  .intro-imagen {
+    flex: none;
+    width: 100%;
+  }
+
+  .intro-imagen img {
+    height: 200px;
+  }
+}

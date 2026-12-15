@@ -1,0 +1,201 @@
+/* Box Model base */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f6f2;
+  color: #222222;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Encabezado y navegación */
+header {
+  background-color: #6e2c00;
+  color: #ffffff;
+  padding: 20px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+nav {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 14px;
+  border: 1px solid #ffffff;
+  border-radius: 4px;
+}
+
+nav a:hover,
+nav a.activo {
+  background-color: #ffffff;
+  color: #6e2c00;
+}
+
+/* Contenido principal */
+main {
+  flex: 1;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.intro {
+  background-color: #ffffff;
+  padding: 25px;
+  border-left: 5px solid #6e2c00;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.intro h2 {
+  color: #6e2c00;
+}
+
+/* Bloque flexible de información y formulario */
+.contenedor-flex {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  align-items: stretch;
+}
+
+.tarjeta {
+  background-color: #ffffff;
+  border: 1px solid #dcd3c8;
+  border-radius: 6px;
+  padding: 20px;
+  flex: 1;
+  min-width: 260px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tarjeta h3 {
+  color: #6e2c00;
+  border-bottom: 1px solid #ede6dc;
+  padding-bottom: 8px;
+}
+
+form {
+  background-color: #ffffff;
+  border: 1px solid #dcd3c8;
+  border-radius: 6px;
+  padding: 25px;
+  flex: 1;
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form h3 {
+  color: #6e2c00;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #bfa996;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+button {
+  width: 100%;
+  background-color: #6e2c00;
+  color: #ffffff;
+  border: none;
+  padding: 12px;
+  border-radius: 4px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #522000;
+}
+
+/* Pie de página */
+footer {
+  background-color: #1c2833;
+  color: #ffffff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Pantallas pequeñas: tarjeta y formulario a ancho completo */
+@media (max-width: 768px) {
+  header {
+    padding: 18px 20px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  nav a {
+    flex: 1;
+    text-align: center;
+  }
+
+  main {
+    padding: 20px;
+    gap: 18px;
+  }
+
+  .intro,
+  .tarjeta,
+  form {
+    padding: 20px;
+  }
+
+  .contenedor-flex {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .tarjeta,
+  form {
+    flex: none;
+    width: 100%;
+    min-width: 0;
+  }
+
+  input,
+  textarea,
+  button {
+    padding: 12px;
+    font-size: 15px;
+  }
+
+  footer {
+    padding: 15px 20px;
+    text-align: center;
+  }
+}
